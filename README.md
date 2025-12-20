@@ -10,6 +10,9 @@ This project shows a basic event-driven system where:
 
 This is a **simplified educational example** and not intended for production use.
 
+event-driven, message-bus, python, failover, resilience, no-dependencies
+
 ## How to Run
 ```bash
+
 python scripts/demo.py
